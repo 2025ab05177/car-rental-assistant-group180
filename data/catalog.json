@@ -1,0 +1,183 @@
+{
+ "cities": [
+  {
+   "name": "Hyderabad",
+   "aliases": [
+    "hyd",
+    "hydrabad",
+    "secunderabad"
+   ]
+  },
+  {
+   "name": "Bengaluru",
+   "aliases": [
+    "bangalore",
+    "blr",
+    "bengalooru"
+   ]
+  },
+  {
+   "name": "Mumbai",
+   "aliases": [
+    "bombay"
+   ]
+  },
+  {
+   "name": "Delhi",
+   "aliases": [
+    "new delhi",
+    "ncr"
+   ]
+  },
+  {
+   "name": "Chennai",
+   "aliases": [
+    "madras"
+   ]
+  },
+  {
+   "name": "Pune",
+   "aliases": []
+  },
+  {
+   "name": "Goa",
+   "aliases": [
+    "panaji",
+    "north goa",
+    "south goa"
+   ]
+  }
+ ],
+ "car_types": [
+  {
+   "name": "Hatchback",
+   "model": "Maruti Swift or similar",
+   "seats": 5,
+   "daily_rate": 1500,
+   "deposit": 5000,
+   "min_age": 21,
+   "aliases": [
+    "hatchback",
+    "hatch",
+    "small car",
+    "compact",
+    "economy car",
+    "economy",
+    "swift"
+   ]
+  },
+  {
+   "name": "Sedan",
+   "model": "Honda City or similar",
+   "seats": 5,
+   "daily_rate": 2200,
+   "deposit": 8000,
+   "min_age": 21,
+   "aliases": [
+    "sedan",
+    "dzire",
+    "verna"
+   ]
+  },
+  {
+   "name": "SUV",
+   "model": "Hyundai Creta or similar",
+   "seats": 5,
+   "daily_rate": 3200,
+   "deposit": 12000,
+   "min_age": 21,
+   "aliases": [
+    "suv",
+    "jeep",
+    "crossover",
+    "creta"
+   ]
+  },
+  {
+   "name": "MPV",
+   "model": "Toyota Innova or similar",
+   "seats": 7,
+   "daily_rate": 3800,
+   "deposit": 10000,
+   "min_age": 21,
+   "aliases": [
+    "mpv",
+    "minivan",
+    "innova",
+    "7 seater",
+    "7-seater",
+    "seven seater",
+    "7 seats",
+    "family car",
+    "people carrier"
+   ]
+  },
+  {
+   "name": "Luxury",
+   "model": "BMW 3 Series or similar",
+   "seats": 5,
+   "daily_rate": 7500,
+   "deposit": 25000,
+   "min_age": 25,
+   "aliases": [
+    "luxury car",
+    "luxury",
+    "premium",
+    "bmw",
+    "mercedes",
+    "audi"
+   ]
+  }
+ ],
+ "fleet": {
+  "Hyderabad": {
+   "Hatchback": 6,
+   "Sedan": 5,
+   "SUV": 4,
+   "MPV": 3,
+   "Luxury": 1
+  },
+  "Bengaluru": {
+   "Hatchback": 8,
+   "Sedan": 6,
+   "SUV": 5,
+   "MPV": 3,
+   "Luxury": 2
+  },
+  "Mumbai": {
+   "Hatchback": 7,
+   "Sedan": 6,
+   "SUV": 4,
+   "MPV": 2,
+   "Luxury": 2
+  },
+  "Delhi": {
+   "Hatchback": 7,
+   "Sedan": 5,
+   "SUV": 5,
+   "MPV": 3,
+   "Luxury": 2
+  },
+  "Chennai": {
+   "Hatchback": 5,
+   "Sedan": 4,
+   "SUV": 3,
+   "MPV": 2,
+   "Luxury": 1
+  },
+  "Pune": {
+   "Hatchback": 4,
+   "Sedan": 3,
+   "SUV": 2,
+   "MPV": 1,
+   "Luxury": 0
+  },
+  "Goa": {
+   "Hatchback": 5,
+   "Sedan": 3,
+   "SUV": 4,
+   "MPV": 2,
+   "Luxury": 1
+  }
+ }
+}
