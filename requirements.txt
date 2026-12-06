@@ -1,0 +1,4 @@
+# Core assistant uses only the Python standard library (Python 3.10+).
+# Optional: HTTP API
+fastapi>=0.110
+uvicorn>=0.29
