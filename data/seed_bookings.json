@@ -1,0 +1,132 @@
+[
+ {
+  "id": "CR-900001",
+  "customer_name": "Anita Rao",
+  "pickup_city": "Mumbai",
+  "car_type": "Sedan",
+  "start_date": "2026-12-18",
+  "end_date": "2026-12-21",
+  "driver_age": 31,
+  "status": "CONFIRMED"
+ },
+ {
+  "id": "CR-900101",
+  "customer_name": "Synthetic User A",
+  "pickup_city": "Goa",
+  "car_type": "SUV",
+  "start_date": "2026-12-20",
+  "end_date": "2027-01-02",
+  "driver_age": 30,
+  "status": "CONFIRMED"
+ },
+ {
+  "id": "CR-900102",
+  "customer_name": "Synthetic User B",
+  "pickup_city": "Goa",
+  "car_type": "SUV",
+  "start_date": "2026-12-20",
+  "end_date": "2027-01-02",
+  "driver_age": 31,
+  "status": "CONFIRMED"
+ },
+ {
+  "id": "CR-900103",
+  "customer_name": "Synthetic User C",
+  "pickup_city": "Goa",
+  "car_type": "SUV",
+  "start_date": "2026-12-20",
+  "end_date": "2027-01-02",
+  "driver_age": 32,
+  "status": "CONFIRMED"
+ },
+ {
+  "id": "CR-900104",
+  "customer_name": "Synthetic User D",
+  "pickup_city": "Goa",
+  "car_type": "SUV",
+  "start_date": "2026-12-20",
+  "end_date": "2027-01-02",
+  "driver_age": 33,
+  "status": "CONFIRMED"
+ },
+ {
+  "id": "CR-900111",
+  "customer_name": "Synthetic User A",
+  "pickup_city": "Hyderabad",
+  "car_type": "Sedan",
+  "start_date": "2026-12-12",
+  "end_date": "2026-12-16",
+  "driver_age": 30,
+  "status": "CONFIRMED"
+ },
+ {
+  "id": "CR-900112",
+  "customer_name": "Synthetic User B",
+  "pickup_city": "Hyderabad",
+  "car_type": "Sedan",
+  "start_date": "2026-12-12",
+  "end_date": "2026-12-16",
+  "driver_age": 31,
+  "status": "CONFIRMED"
+ },
+ {
+  "id": "CR-900113",
+  "customer_name": "Synthetic User C",
+  "pickup_city": "Hyderabad",
+  "car_type": "Sedan",
+  "start_date": "2026-12-12",
+  "end_date": "2026-12-16",
+  "driver_age": 32,
+  "status": "CONFIRMED"
+ },
+ {
+  "id": "CR-900114",
+  "customer_name": "Synthetic User D",
+  "pickup_city": "Hyderabad",
+  "car_type": "Sedan",
+  "start_date": "2026-12-12",
+  "end_date": "2026-12-16",
+  "driver_age": 33,
+  "status": "CONFIRMED"
+ },
+ {
+  "id": "CR-900115",
+  "customer_name": "Synthetic User E",
+  "pickup_city": "Hyderabad",
+  "car_type": "Sedan",
+  "start_date": "2026-12-12",
+  "end_date": "2026-12-16",
+  "driver_age": 34,
+  "status": "CONFIRMED"
+ },
+ {
+  "id": "CR-900121",
+  "customer_name": "Synthetic User A",
+  "pickup_city": "Bengaluru",
+  "car_type": "Hatchback",
+  "start_date": "2026-12-24",
+  "end_date": "2026-12-28",
+  "driver_age": 30,
+  "status": "CONFIRMED"
+ },
+ {
+  "id": "CR-900122",
+  "customer_name": "Synthetic User B",
+  "pickup_city": "Bengaluru",
+  "car_type": "Hatchback",
+  "start_date": "2026-12-24",
+  "end_date": "2026-12-28",
+  "driver_age": 31,
+  "status": "CONFIRMED"
+ },
+ {
+  "id": "CR-900123",
+  "customer_name": "Synthetic User C",
+  "pickup_city": "Bengaluru",
+  "car_type": "Hatchback",
+  "start_date": "2026-12-24",
+  "end_date": "2026-12-28",
+  "driver_age": 32,
+  "status": "CONFIRMED"
+ }
+]
