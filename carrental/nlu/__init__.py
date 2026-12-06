@@ -39,7 +39,9 @@ class NLU:
         bare_ok = not flags.any_non_slot()
         ent = self.extractor.extract(text, st.pending, bare_ok)
         dp = parse_dates(text, self.clock.today())
-        dres = resolve_dates(dp, st.pending, st.start_date, st.end_date, st.ambiguous_date, text)
+        # A policy question ("what about late return?") is never an answer to "pickup or return date?".
+        pending_amb = None if flags.policy else st.ambiguous_date
+        dres = resolve_dates(dp, st.pending, st.start_date, st.end_date, pending_amb, text)
         if flags.oos and not re.search(r"\b(?:cars?|rent|rental|hire)\b", text, re.I) and not ent.car_types:
             ent, dres = Entities(booking_ids=ent.booking_ids), DateResolution()   # e.g. "book a flight to Delhi"
         res = NLUResult(text, flags, ent, dres)
