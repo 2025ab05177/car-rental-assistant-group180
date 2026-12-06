@@ -1,0 +1,41 @@
+{
+ "title": "Synthetic Car Rental Policy (course project data)",
+ "sections": [
+  {
+   "id": "P1",
+   "title": "Driver eligibility and documents",
+   "keywords": "age licence license documents id proof credit card eligibility minimum maximum young",
+   "text": "The driver must be at least 21 years old (25 for Luxury cars) and not older than 75, and must hold a valid driving licence for at least 1 year. At pickup the driver must show the original driving licence, a government photo ID and a credit or debit card in the driver's own name."
+  },
+  {
+   "id": "P2",
+   "title": "Security deposit",
+   "keywords": "deposit security refundable refund blocked card damage fines deductions",
+   "text": "A refundable security deposit is blocked on the driver's card at pickup: Hatchback Rs 5,000, Sedan Rs 8,000, SUV Rs 12,000, MPV Rs 10,000, Luxury Rs 25,000. It is released within 7 working days after the return inspection. Damage, traffic fines, fuel shortfall, cleaning and late-return charges are deducted from it."
+  },
+  {
+   "id": "P3",
+   "title": "Late return",
+   "keywords": "late return grace delay overdue extension extend hour charge penalty",
+   "text": "The return time is the same as the pickup time (10:00 AM by default). There is a 60-minute grace period. After that, every started hour of delay costs 25% of the car's daily rate, capped at one full day's rent. An extension must be requested at least 4 hours before the return time and depends on availability."
+  },
+  {
+   "id": "P4",
+   "title": "Holds and cancellation",
+   "keywords": "hold cancellation cancel expire expiry validity booking no-show refund",
+   "text": "A hold keeps the car for 24 hours; an unconfirmed hold expires automatically. Cancellation is free up to 24 hours before pickup. Within 24 hours of pickup, or for a no-show, one day's rent is charged."
+  },
+  {
+   "id": "P5",
+   "title": "Fuel and mileage",
+   "keywords": "fuel petrol diesel tank km mileage kilometre kilometer excess limit",
+   "text": "Cars are given with a full tank and must be returned full. If the tank is not full, the actual fuel cost plus a Rs 250 service fee is charged. Mileage is 250 km per day free; every extra km costs Rs 12."
+  },
+  {
+   "id": "P6",
+   "title": "Rental limits and service area",
+   "keywords": "limit days duration advance one-way city area outstation maximum minimum",
+   "text": "A rental lasts from 1 to 30 days and can be booked up to 180 days in advance. The car must be returned in the city where it was picked up; one-way rentals are not available. Pickup and return time are fixed at 10:00 AM in this version."
+  }
+ ]
+}
